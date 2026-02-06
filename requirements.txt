@@ -1,0 +1,4 @@
+# Runtime dependencies (Python 3.10+)
+# The core utilities use only the standard library.
+# These are for testing and development.
+pytest>=7.0

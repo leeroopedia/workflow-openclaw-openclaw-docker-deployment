@@ -1,0 +1,42 @@
+# Git
+.git
+.worktrees
+
+# Build caches
+.bun-cache
+.bun
+.pnpm-store
+.turbo
+.cache
+.next
+
+# Temp files
+.tmp
+tmp
+.DS_Store
+
+# Media assets (not needed at runtime)
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.gif
+*.mp4
+*.mov
+*.wav
+*.mp3
+
+# Dependencies (rebuilt in container)
+node_modules
+
+# Build output (rebuilt in container)
+dist
+coverage
+
+# Logs and traces
+*.log
+*.trace
+
+# Platform-specific app trees
+apps/
+assets/
